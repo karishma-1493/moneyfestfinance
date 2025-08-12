@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MoneyFest Finance — Your Wealth, Our Expertise</title>
+  <meta name="description" content="MoneyFest Finance — Trusted loan consultancy in Mumbai offering personal loans, business loans, home loans, LAP, CGTMSE, education loans and bill discounting. Contact us at 7208195934." />
+  <meta name="keywords" content="personal loan, business loan, home loan, loan against property, CGTMSE, education loan, bill discounting, working capital, overdraft, MoneyFest Finance, Borivali, Mumbai" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "MoneyFest Finance",
+    "image": "assets/logo.png",
+    "telephone": "+91 7208195934",
+    "email": "karishmarane@moneyfestfinance.com",
+    "address": {
+      "@type":"PostalAddress",
+      "streetAddress":"OFFICE NO.904/9TH FLOOR, PARAS BUSINESS CENTER PREMISES, CSL KASTURBA ROAD NO.1",
+      "addressLocality":"Borivali (East)",
+      "addressRegion":"Mumbai",
+      "postalCode":"400066",
+      "addressCountry":"IN"
+    }
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="container topbar">
+    <div class="brand">
+      <img src="assets/logo_large.png" alt="MoneyFest Finance" class="logo-img" />
+      <div>
+        <div style="font-weight:800;font-family:Poppins;">MoneyFest Finance</div>
+        <div class="tagline">Your Wealth, Our Expertise</div>
+      </div>
+    </div>
+    <nav aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:12px">
+      <div class="contact-pill">Call: 7208195934</div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="hero-wrap">
+    <div class="hero-bg-anim" aria-hidden="true"></div>
+    <section class="hero">
+      <div style="position:relative;z-index:2">
+        <h1 class="typewriter">MoneyFest Finance</h1>
+        <p class="hero-sub">Your Wealth, Our Expertise</p>
+        <p style="color:rgba(255,255,255,0.95);max-width:640px;margin-top:12px">Easy, transparent, and quick access to loans — personal, business, home, LAP, overdraft, CGTMSE, education loans and bill discounting. Trusted advisors to guide you through the entire process.</p>
+        <div style="display:flex;gap:12px;align-items:center;margin-top:18px">
+          <a class="btn btn-green" href="contact.html">Apply Now</a>
+          <a class="btn-ghost" href="https://wa.me/917208195934?text=Hi%20I%27m%20interested%20in%20a%20loan%20consultation" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+
+      <aside class="card" aria-label="Quick apply & EMI calculator" style="position:relative;z-index:2">
+        <div class="small-title">Quick Loan Inquiry</div>
+        <form id="inquiryForm" action="https://formspree.io/f/your-id-here" method="POST">
+          <div class="row">
+            <div><label for="name">Full name</label><input id="name" name="name" placeholder="Your name" required /></div>
+            <div><label for="phone">Phone</label><input id="phone" name="phone" placeholder="+91 9XXXXXXXXX" required /></div>
+          </div>
+          <div style="margin-top:10px"><label for="loanType">Loan Type</label>
+            <select id="loanType" name="loanType" required>
+              <option>Personal Loan</option><option>Business Loan</option><option>Overdraft Facility</option><option>Home Loan</option><option>Loan Against Property</option><option>Working Capital</option><option>CGTMSE</option><option>Education Loan</option><option>Bill Discounting</option>
+            </select></div>
+          <div style="margin-top:10px"><label for="message">Message / Notes</label><textarea id="message" name="message" placeholder="Preferred loan amount, tenure, quick notes..."></textarea></div>
+          <div style="display:flex;gap:8px;margin-top:12px">
+            <button type="submit" class="btn btn-green" style="flex:1">Submit Inquiry</button>
+            <a class="btn" href="mailto:karishmarane@moneyfestfinance.com" style="background:#fff;color:var(--green-1;padding:10px 12px;align-self:center">Email</a>
+          </div>
+          <div class="muted" style="font-size:12px;margin-top:8px">We respect your privacy — we won't share your data.</div>
+        </form>
+        <hr style="margin:14px 0;border:none;border-top:1px solid #f0f7f4">
+        <div class="small-title">EMI Calculator</div>
+        <label for="principal" class="muted">Loan Amount (₹)</label><input id="principal" type="number" placeholder="e.g., 500000" />
+        <div class="emi-row">
+          <div><label for="rate" class="muted">Annual Rate (%)</label><input id="rate" type="number" step="0.01" placeholder="e.g., 10.5" /></div>
+          <div><label for="tenure" class="muted">Tenure (years)</label><input id="tenure" type="number" step="0.1" placeholder="e.g., 5" /></div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:10px">
+          <button id="calcBtn" class="btn btn-green" type="button" style="flex:1">Calculate</button>
+          <button id="resetBtn" class="btn" type="button" style="flex:0 0 90px;background:#fff;color:var(--green-1);border:1px solid rgba(0,0,0,0.06)">Reset</button>
+        </div>
+        <div id="emiResult" style="margin-top:12px;display:none"><div class="result"><div style="font-weight:700;font-size:18px" id="emiValue">₹ 0</div><div class="muted" id="emiBreak">Monthly EMI • Total Payment • Total Interest</div></div></div>
+      </aside>
+    </section>
+  </div>
+
+  <section id="services" style="margin-top:28px">
+    <h2 style="font-family:Poppins;margin:0 0 10px 0;color:var(--green-1)">Our Services</h2>
+    <div class="services">
+      <div class="service fade-in" data-parallax="0.02"><div class="icon-wrap">P</div><div><h4>Personal Loan</h4><p>Quick processing with tailored repayment options.</p></div></div>
+      <div class="service fade-in" data-parallax="0.03"><div class="icon-wrap">B</div><div><h4>Business Loan</h4><p>Working capital, term loans & MSME finance support.</p></div></div>
+      <div class="service fade-in" data-parallax="0.02"><div class="icon-wrap">O</div><div><h4>Overdraft Facility</h4><p>Flexible overdraft solutions for short-term liquidity.</p></div></div>
+      <div class="service fade-in" data-parallax="0.01"><div class="icon-wrap">H</div><div><h4>Home Loan</h4><p>Competitive rates and assistance from application to disbursal.</p></div></div>
+      <div class="service fade-in" data-parallax="0.025"><div class="icon-wrap">L</div><div><h4>Loan Against Property</h4><p>High-ticket loans secured by property at good rates.</p></div></div>
+      <div class="service fade-in" data-parallax="0.02"><div class="icon-wrap">W</div><div><h4>Working Capital</h4><p>Financing to manage day-to-day operations.</p></div></div>
+      <div class="service fade-in" data-parallax="0.018"><div class="icon-wrap">C</div><div><h4>CGTMSE</h4><p>Government-backed guarantees for MSME loans.</p></div></div>
+      <div class="service fade-in" data-parallax="0.015"><div class="icon-wrap">E</div><div><h4>Education Loan</h4><p>Loans for higher education in India & abroad.</p></div></div>
+      <div class="service fade-in" data-parallax="0.02"><div class="icon-wrap">D</div><div><h4>Bill Discounting</h4><p>Short-term liquidity against receivables and invoices.</p></div></div>
+    </div>
+  </section>
+
+  <section class="why" style="margin-top:6px">
+    <div class="point card fade-in" data-parallax="0.02"><h3>Expert Loan Advisors</h3><p>Experienced advisors who match your profile to the best lenders and negotiate better terms.</p></div>
+    <div class="point card fade-in" data-parallax="0.02"><h3>Transparent Fees</h3><p>No hidden charges — we share fee breakups and lender terms upfront for informed decisions.</p></div>
+  </section>
+
+  <section class="cta-strip" style="margin-top:18px">
+    <div class="cta-left"><h3>Ready to get started?</h3><p>Schedule a free consultation — we’ll estimate options and shortlist lenders for you.</p></div>
+    <div style="display:flex;gap:12px;align-items:center"><a class="btn btn-green" href="contact.html">Apply Now</a><a class="btn-ghost" href="tel:7208195934">Call Us</a></div>
+  </section>
+
+  <section style="margin-top:18px" class="fade-in">
+    <div class="card" style="padding:18px">
+      <h3>Request a Callback</h3>
+      <form id="callbackForm" action="https://formspree.io/f/your-id-here" method="POST">
+        <div class="row">
+          <div><label for="cbname">Name</label><input id="cbname" name="name" required /></div>
+          <div><label for="cbphone">Phone</label><input id="cbphone" name="phone" required /></div>
+        </div>
+        <div style="margin-top:10px"><label for="loanTypeCallback">Loan Type</label>
+          <select id="loanTypeCallback" name="loanTypeCallback"><option>Personal Loan</option><option>Business Loan</option><option>Home Loan</option><option>Other</option></select></div>
+        <div style="margin-top:10px"><label for="callbackTime">Preferred callback time</label><input id="callbackTime" name="callbackTime" placeholder="e.g., Tomorrow 3-5pm" /></div>
+        <div style="display:flex;gap:8px;margin-top:12px"><button class="btn btn-green" type="submit">Request Callback</button><button type="button" class="btn" onclick="document.getElementById('callbackForm').reset()">Clear</button></div>
+      </form>
+    </div>
+  </section>
+
+  <footer style="margin-top:18px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div style="color:#fff">© <span id="year"></span> MoneyFest Finance. All rights reserved.</div>
+      <div style="color:rgba(255,255,255,0.9)">MONEYFEST FINANCE — OFFICE NO.904/9TH FLOOR, PARAS BUSINESS CENTER PREMISES, CSL KASTURBA ROAD NO.1, BORIVALI (EAST), MUMBAI -400066</div>
+    </div>
+  </footer>
+</main>
+
+<div class="whatsapp-float">
+  <a href="https://wa.me/917208195934?text=Hi%20I%27m%20interested%20in%20a%20loan" target="_blank" class="callback-btn">💬 WhatsApp</a>
+</div>
+<div class="callback-fixed">
+  <button class="callback-btn" onclick="document.getElementById('callbackForm').scrollIntoView({behavior:'smooth'})">📞 Request Callback</button>
+</div>
+<button class="back-top" aria-label="Back to top">↑</button>
+
+<div id="thankYouPopup" style="display:none;position:fixed;inset:0;align-items:center;justify-content:center;background:rgba(0,0,0,0.4);z-index:120">
+  <div style="background:#fff;padding:20px;border-radius:10px;max-width:420px;text-align:center">
+    <h3 style="margin-top:0">Thank you!</h3>
+    <p>We received your request. We'll contact you shortly.</p>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
